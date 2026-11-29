@@ -4,11 +4,11 @@ import { createClient } from "@supabase/supabase-js";
 // a los valores directos para que `npm run dev` funcione sin .env.
 const SUPABASE_URL =
   import.meta.env.VITE_SUPABASE_URL ||
-  "https://nyepdzvaaupfbbxuenil.supabase.co";
+  "https://ngnwiewtwprjaigieoac.supabase.co";
 const SUPABASE_ANON_KEY =
   import.meta.env.VITE_SUPABASE_ANON_KEY ||
   import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY ||
-  "sb_publishable_7f6UeGU-m2Pk7iiZqAv76g_NTDJbZHL";
+  "sb_publishable_xPt8PzCW6hJuZ23tQf15qQ_4fRkuldt";
 
 if (!SUPABASE_URL || !SUPABASE_ANON_KEY) {
   console.error(
