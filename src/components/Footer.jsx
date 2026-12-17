@@ -5,13 +5,13 @@ export function Footer() {
   const [esAdminOVendedor, setEsAdminOVendedor] = useState(false);
 
   useEffect(() => {
-    // 1. Cargar sesión inicial
+    // 1. Cargar sesión inicial correctamente
     supabase.auth.getSession().then(({ data }) => {
       setSesion(data.session);
       verificarRol(data.session);
     });
 
-    // 2. Escuchar cambios de estado en Auth
+    // 2. Escuchar cambios de estado en Auth 
     const { data: authListener } = supabase.auth.onAuthStateChange(
       (_evento, nuevaSesion) => {
         setSesion(nuevaSesion);
