@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from "react";
 import { supabase } from "../js/supabase.js";
-
 export function Footer() {
   const [sesion, setSesion] = useState(null);
   const [esAdminOVendedor, setEsAdminOVendedor] = useState(false);
@@ -19,7 +18,6 @@ export function Footer() {
         verificarRol(nuevaSesion);
       },
     );
-
     return () => {
       authListener.subscription.unsubscribe();
     };
